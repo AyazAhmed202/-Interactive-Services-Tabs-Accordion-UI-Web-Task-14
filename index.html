@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services — Interactive Tabs & Accordion</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<div class="page">
+
+  <!-- ── Header ── -->
+  <header class="header">
+    <div class="header__eyebrow">What We Offer</div>
+    <h1 class="header__title">Services Built for<br>the Modern Web</h1>
+    <p class="header__sub">From pixel-perfect interfaces to intelligent automation — we craft solutions that scale with your ambition.</p>
+  </header>
+
+  <!-- ══════════════════════════════════════
+       DESKTOP TABS
+  ══════════════════════════════════════ -->
+  <div class="tabs-shell" role="tablist" aria-label="Services">
+
+    <!-- Sidebar nav -->
+    <nav class="tabs-nav">
+      <button class="tab-btn active" data-tab="web" data-service="web" role="tab" aria-selected="true" aria-controls="panel-web" id="tab-web">
+        <span class="tab-icon">🌐</span>
+        <span class="tab-btn-label">Web Dev</span>
+      </button>
+      <button class="tab-btn" data-tab="mobile" data-service="mobile" role="tab" aria-selected="false" aria-controls="panel-mobile" id="tab-mobile">
+        <span class="tab-icon">📱</span>
+        <span class="tab-btn-label">Mobile Apps</span>
+      </button>
+      <button class="tab-btn" data-tab="ai" data-service="ai" role="tab" aria-selected="false" aria-controls="panel-ai" id="tab-ai">
+        <span class="tab-icon">🤖</span>
+        <span class="tab-btn-label">AI Solutions</span>
+      </button>
+      <button class="tab-btn" data-tab="python" data-service="python" role="tab" aria-selected="false" aria-controls="panel-python" id="tab-python">
+        <span class="tab-icon">🐍</span>
+        <span class="tab-btn-label">Python Automation</span>
+      </button>
+    </nav>
+
+    <!-- Panels -->
+    <div class="tabs-panels">
+
+      <!-- Web Development -->
+      <div class="tab-panel active" id="panel-web" data-service="web" role="tabpanel" aria-labelledby="tab-web">
+        <div class="panel-badge">🌐 Service 01</div>
+        <h2 class="panel-title">Web Development</h2>
+        <p class="panel-desc">We build fast, scalable, and visually exceptional web experiences. From marketing sites to complex SaaS platforms — architected for performance and designed for delight.</p>
+        <p class="panel-features-title">What's Included</p>
+        <div class="features-grid">
+          <div class="feature-item"><span class="feature-dot"></span>Responsive UI / UX Design</div>
+          <div class="feature-item"><span class="feature-dot"></span>React & Next.js Development</div>
+          <div class="feature-item"><span class="feature-dot"></span>REST & GraphQL APIs</div>
+          <div class="feature-item"><span class="feature-dot"></span>CMS Integration (Sanity, Contentful)</div>
+          <div class="feature-item"><span class="feature-dot"></span>Performance & Core Web Vitals</div>
+          <div class="feature-item"><span class="feature-dot"></span>Deployment & CI/CD Pipelines</div>
+        </div>
+      </div>
+
+      <!-- Mobile Apps -->
+      <div class="tab-panel" id="panel-mobile" data-service="mobile" role="tabpanel" aria-labelledby="tab-mobile">
+        <div class="panel-badge">📱 Service 02</div>
+        <h2 class="panel-title">Mobile App Development</h2>
+        <p class="panel-desc">Cross-platform mobile applications that feel native on every device. We turn your product vision into smooth, performant apps that users keep coming back to.</p>
+        <p class="panel-features-title">What's Included</p>
+        <div class="features-grid">
+          <div class="feature-item"><span class="feature-dot"></span>React Native & Expo</div>
+          <div class="feature-item"><span class="feature-dot"></span>iOS & Android Publishing</div>
+          <div class="feature-item"><span class="feature-dot"></span>Push Notifications & Auth</div>
+          <div class="feature-item"><span class="feature-dot"></span>Offline-first Architecture</div>
+          <div class="feature-item"><span class="feature-dot"></span>App Store Optimization</div>
+          <div class="feature-item"><span class="feature-dot"></span>Analytics & Crash Reporting</div>
+        </div>
+      </div>
+
+      <!-- AI Solutions -->
+      <div class="tab-panel" id="panel-ai" data-service="ai" role="tabpanel" aria-labelledby="tab-ai">
+        <div class="panel-badge">🤖 Service 03</div>
+        <h2 class="panel-title">AI Solutions</h2>
+        <p class="panel-desc">Integrate state-of-the-art AI into your products and workflows. We design, fine-tune, and deploy intelligent systems — from LLM-powered features to custom ML pipelines.</p>
+        <p class="panel-features-title">What's Included</p>
+        <div class="features-grid">
+          <div class="feature-item"><span class="feature-dot"></span>LLM Integration (GPT, Claude)</div>
+          <div class="feature-item"><span class="feature-dot"></span>RAG & Vector Databases</div>
+          <div class="feature-item"><span class="feature-dot"></span>Custom Model Fine-Tuning</div>
+          <div class="feature-item"><span class="feature-dot"></span>AI Chatbots & Agents</div>
+          <div class="feature-item"><span class="feature-dot"></span>Computer Vision Pipelines</div>
+          <div class="feature-item"><span class="feature-dot"></span>ML Ops & Model Monitoring</div>
+        </div>
+      </div>
+
+      <!-- Python Automation -->
+      <div class="tab-panel" id="panel-python" data-service="python" role="tabpanel" aria-labelledby="tab-python">
+        <div class="panel-badge">🐍 Service 04</div>
+        <h2 class="panel-title">Python Automation</h2>
+        <p class="panel-desc">Eliminate repetitive manual tasks and supercharge your team's productivity. We build robust automation scripts, data pipelines, and scheduled workflows that run reliably at scale.</p>
+        <p class="panel-features-title">What's Included</p>
+        <div class="features-grid">
+          <div class="feature-item"><span class="feature-dot"></span>Web Scraping & Data Collection</div>
+          <div class="feature-item"><span class="feature-dot"></span>ETL / Data Pipelines</div>
+          <div class="feature-item"><span class="feature-dot"></span>Scheduled Task Automation</div>
+          <div class="feature-item"><span class="feature-dot"></span>API Integrations & Webhooks</div>
+          <div class="feature-item"><span class="feature-dot"></span>Report Generation (PDF/Excel)</div>
+          <div class="feature-item"><span class="feature-dot"></span>Monitoring & Alerting Systems</div>
+        </div>
+      </div>
+
+    </div><!-- /tabs-panels -->
+  </div><!-- /tabs-shell -->
+
+
+  <!-- ══════════════════════════════════════
+       MOBILE ACCORDION
+  ══════════════════════════════════════ -->
+  <div class="accordion-shell" id="accordion">
+
+    <!-- Web Development -->
+    <div class="acc-item" data-service="web">
+      <button class="acc-trigger" aria-expanded="true">
+        <span class="acc-icon-wrap">🌐</span>
+        <span class="acc-title-wrap">
+          <span class="acc-title">Web Development</span>
+          <span class="acc-subtitle">Sites, apps & platforms</span>
+        </span>
+        <span class="acc-chevron" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+            <path d="M2 5l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+      </button>
+      <div class="acc-body" style="max-height:500px">
+        <div class="acc-body-inner">
+          <p class="acc-desc">Fast, scalable, and visually exceptional web experiences — from marketing sites to complex SaaS platforms.</p>
+          <div class="acc-features">
+            <div class="acc-feature"><span class="acc-feature-dot"></span>Responsive UI / UX Design</div>
+            <div class="acc-feature"><span class="acc-feature-dot"></span>React & Next.js Development</div>
+            <div class="acc-feature"><span class="acc-feature-dot"></span>REST & GraphQL APIs</div>
+            <div class="acc-feature"><span class="acc-feature-dot"></span>CMS Integration (Sanity, Contentful)</div>
+            <div class="acc-feature"><span class="acc-feature-dot"></span>Performance & Core Web Vitals</div>
+            <div class="acc-feature"><span class="acc-feature-dot"></span>Deployment & CI/CD Pipelines</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Apps -->
+    <div class="acc-item" data-service="mobile">
+      <button class="acc-trigger" aria-expanded="false">
+        <span class="acc-icon-wrap">📱</span>
+        <span class="acc-title-wrap">
+          <span class="acc-title">Mobile App Development</span>
+          <span class="acc-subtitle">iOS & Android, React Native</span>
+        </span>
+        <span class="acc-chevron" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+            <path d="M2 5l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+      </button>
+      <div class="acc-body">
+        <div class="acc-body-inner">
+          <p class="acc-desc">Cross-platform mobile apps that feel native on every device — smooth, performant, and delightful to use.</p>
+          <div class="acc-features">
+            <div class="acc-feature"><span class="acc-feature-dot"></span>React Native & Expo</div>
+            <div class="acc-feature"><span class="acc-feature-dot"></span>iOS & Android Publishing</div>
+            <div class="acc-feature"><span class="acc-feature-dot"></span>Push Notifications & Auth</div>
+            <div class="acc-feature"><span class="acc-feature-dot"></span>Offline-first Architecture</div>
+            <div class="acc-feature"><span class="acc-feature-dot"></span>App Store Optimization</div>
+            <div class="acc-feature"><span class="acc-feature-dot"></span>Analytics & Crash Reporting</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- AI Solutions -->
+    <div class="acc-item" data-service="ai">
+      <button class="acc-trigger" aria-expanded="false">
+        <span class="acc-icon-wrap">🤖</span>
+        <span class="acc-title-wrap">
+          <span class="acc-title">AI Solutions</span>
+          <span class="acc-subtitle">LLMs, ML & intelligent agents</span>
+        </span>
+        <span class="acc-chevron" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+            <path d="M2 5l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+      </button>
+      <div class="acc-body">
+        <div class="acc-body-inner">
+          <p class="acc-desc">State-of-the-art AI integration — LLM-powered features, fine-tuned models, and end-to-end ML pipelines.</p>
+          <div class="acc-features">
+            <div class="acc-feature"><span class="acc-feature-dot"></span>LLM Integration (GPT, Claude)</div>
+            <div class="acc-feature"><span class="acc-feature-dot"></span>RAG & Vector Databases</div>
+            <div class="acc-feature"><span class="acc-feature-dot"></span>Custom Model Fine-Tuning</div>
+            <div class="acc-feature"><span class="acc-feature-dot"></span>AI Chatbots & Agents</div>
+            <div class="acc-feature"><span class="acc-feature-dot"></span>Computer Vision Pipelines</div>
+            <div class="acc-feature"><span class="acc-feature-dot"></span>ML Ops & Model Monitoring</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Python Automation -->
+    <div class="acc-item" data-service="python">
+      <button class="acc-trigger" aria-expanded="false">
+        <span class="acc-icon-wrap">🐍</span>
+        <span class="acc-title-wrap">
+          <span class="acc-title">Python Automation</span>
+          <span class="acc-subtitle">Scripts, pipelines & workflows</span>
+        </span>
+        <span class="acc-chevron" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+            <path d="M2 5l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+      </button>
+      <div class="acc-body">
+        <div class="acc-body-inner">
+          <p class="acc-desc">Robust automation scripts, data pipelines, and scheduled workflows that eliminate repetitive tasks and run reliably at scale.</p>
+          <div class="acc-features">
+            <div class="acc-feature"><span class="acc-feature-dot"></span>Web Scraping & Data Collection</div>
+            <div class="acc-feature"><span class="acc-feature-dot"></span>ETL / Data Pipelines</div>
+            <div class="acc-feature"><span class="acc-feature-dot"></span>Scheduled Task Automation</div>
+            <div class="acc-feature"><span class="acc-feature-dot"></span>API Integrations & Webhooks</div>
+            <div class="acc-feature"><span class="acc-feature-dot"></span>Report Generation (PDF/Excel)</div>
+            <div class="acc-feature"><span class="acc-feature-dot"></span>Monitoring & Alerting Systems</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /accordion -->
+
+</div><!-- /page -->
+
+<script src="script.js"></script>
+</body>
+</html>
